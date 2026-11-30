@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2501593,
       "digest": "sha256:a9e7b1fa9e3ca94af10418e935702732abcaf8be0b4fc29fda5566ea7d38fd86",
-      "download_count": 287,
+      "download_count": 289,
       "created_at": "2026-03-21T07:22:02Z",
       "updated_at": "2026-03-21T07:22:02Z",
       "browser_download_url": "https://github.com/edoardottt/pwdsafety/releases/download/v0.4.2/pwdsafety_0.4.2_linux_amd64.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2282515,
       "digest": "sha256:1f53dd4e2a5cab9af18432fc9d7de5d06fab2cae1bbaeb6a797df0e79ed4d025",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-03-21T07:22:02Z",
       "updated_at": "2026-03-21T07:22:02Z",
       "browser_download_url": "https://github.com/edoardottt/pwdsafety/releases/download/v0.4.2/pwdsafety_0.4.2_linux_arm64.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2343846,
       "digest": "sha256:d74597c519e186274b936c13cf41b7738cb65a70c668be91f3329e476472d0c0",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-03-21T07:22:02Z",
       "updated_at": "2026-03-21T07:22:03Z",
       "browser_download_url": "https://github.com/edoardottt/pwdsafety/releases/download/v0.4.2/pwdsafety_0.4.2_macOS_arm64.zip"
