@@ -30,8 +30,8 @@ Overall score: **3 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 0/9 approved changesets -- score normalized to 0
 - **Maintained** (1/10) — 2 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 1
+- **Code-Review** (0/10) — Found 0/9 approved changesets -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-02 | 0 | 0 | 1 | 0 | 0 | 2 |
-| last180d | 2026-06-04 | 0 | 0 | 1 | 0 | 0 | 2 |
-| 360d | 2025-12-06 | 1 | 6 | 1 | 0 | 0 | 10 |
-| last720d | 2024-12-11 | 2 | 19 | 1 | 0 | 0 | 53 |
+| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 90d | 2026-09-03 | 0 | 0 | 1 | 0 | 0 | 2 |
+| last180d | 2026-06-05 | 0 | 0 | 1 | 0 | 0 | 2 |
+| 360d | 2025-12-07 | 1 | 6 | 1 | 0 | 0 | 10 |
+| last720d | 2024-12-12 | 2 | 18 | 1 | 0 | 0 | 53 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for pwdsafety lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:00:28Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:19:12Z._
