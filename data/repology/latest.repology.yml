@@ -101,6 +101,17 @@
     - mail@fabian-affolter.ch
   licenses:
     - GPL-3.0-or-later
+- repo: nix_stable_26_11
+  srcname: pwdsafety
+  visiblename: pwdsafety
+  version: 0.4.2
+  origversion: null
+  status: newest
+  summary: Command line tool checking password safety
+  maintainers:
+    - mail@fabian-affolter.ch
+  licenses:
+    - GPL-3.0-or-later
 - repo: nix_unstable
   srcname: pwdsafety
   visiblename: pwdsafety
