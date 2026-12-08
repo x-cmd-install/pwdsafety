@@ -58,12 +58,12 @@ x install pwdsafety
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-08 | 0 | 0 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-08 | 0 | 0 | 0 | 0 | 0 | 2 |
-| last180d | 2026-06-10 | 0 | 0 | 1 | 0 | 0 | 2 |
-| 360d | 2025-12-12 | 1 | 6 | 1 | 0 | 0 | 9 |
-| last720d | 2024-12-17 | 2 | 18 | 1 | 0 | 0 | 51 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 0 | 2 |
+| last180d | 2026-06-11 | 0 | 0 | 1 | 0 | 0 | 2 |
+| 360d | 2025-12-13 | 1 | 6 | 1 | 0 | 0 | 9 |
+| last720d | 2024-12-18 | 2 | 18 | 1 | 0 | 0 | 51 |
 
 ## Release 资产
 
@@ -79,14 +79,6 @@ x install pwdsafety
 | [pwdsafety_0.4.2_windows_386.zip](https://github.com/edoardottt/pwdsafety/releases/download/v0.4.2/pwdsafety_0.4.2_windows_386.zip) | 2.4 MiB | `native/win/x64` |
 | [pwdsafety_0.4.2_windows_amd64.zip](https://github.com/edoardottt/pwdsafety/releases/download/v0.4.2/pwdsafety_0.4.2_windows_amd64.zip) | 2.5 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/pwdsafety) 上共有 **11** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**4** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Nix unstable | `0.4.2` | ✅ latest |
-
 ## 改进这些数据
 
 pwdsafety 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `pwdsafety` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -96,4 +88,4 @@ pwdsafety 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261207.yml` · 2026-12-07T08:37:15Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T12:43:30Z._
