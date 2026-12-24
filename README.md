@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-24 | 0 | 0 | 0 | 0 | 0 | 2 |
-| last180d | 2026-06-26 | 0 | 0 | 1 | 0 | 0 | 2 |
-| 360d | 2025-12-28 | 1 | 5 | 1 | 0 | 0 | 9 |
-| last720d | 2025-01-02 | 2 | 18 | 1 | 0 | 0 | 51 |
+| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 0 | 2 |
+| last180d | 2026-06-27 | 0 | 0 | 1 | 0 | 0 | 2 |
+| 360d | 2025-12-29 | 1 | 5 | 1 | 0 | 0 | 9 |
+| last720d | 2025-01-03 | 2 | 18 | 1 | 0 | 0 | 51 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for pwdsafety lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:18:07Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:24:37Z._
